@@ -1,0 +1,8 @@
+config.py
+untitled.ipynb
+logs/
+data/
+.env
+__pycache__/
+*.pyc
+*__init__.py
